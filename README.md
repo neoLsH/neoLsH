@@ -1,6 +1,6 @@
 ## About me
 
-I'm a backend engineer at Alibaba (Qwen Application) in Guangzhou, building web data infrastructure: large-scale page rendering and content acquisition services that connect the open web to LLM applications.
+I'm a backend engineer at Alibaba (Qwen Applications Business Group) in Guangzhou, building web data infrastructure: large-scale page rendering and content acquisition services that connect the open web to LLM applications.
 
 I work mostly in Go, Java, TypeScript and shell. I care about reliability, observability, and keeping systems boring.
 
